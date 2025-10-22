@@ -3,6 +3,7 @@
 > Sync AI agent memories across platforms
 
 [![npm version](https://badge.fury.io/js/%40mem2%2Fcli.svg)](https://www.npmjs.com/package/@mem2/cli)
+[![Test](https://github.com/winrey/mem2-cli/actions/workflows/test.yml/badge.svg)](https://github.com/winrey/mem2-cli/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **@mem2/cli** is a command-line tool that synchronizes AI agent memory files across different platforms, enabling seamless collaboration between Claude Code, Cursor, Codex, Gemini, and other AI coding assistants.
