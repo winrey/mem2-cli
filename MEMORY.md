@@ -160,6 +160,7 @@ Creates `.mem2rc.json` and optionally helps import existing files.
 Converts CLAUDE.md or AGENTS.md to MEMORY.md.
 
 **Flow**:
+
 1. Check source exists
 2. Detect format
 3. Check if MEMORY.md exists (show timestamps if yes)
@@ -171,6 +172,7 @@ Converts CLAUDE.md or AGENTS.md to MEMORY.md.
 Compiles MEMORY.md to target formats.
 
 **Flow**:
+
 1. Check MEMORY.md exists
 2. Determine targets (from options or config)
 3. Deduplicate targets (codex/gemini both → AGENTS.md)
@@ -182,6 +184,7 @@ Compiles MEMORY.md to target formats.
 Watch mode for auto-syncing.
 
 **Flow**:
+
 1. Load config
 2. Initialize ignore matcher
 3. Scan and auto-complete files
@@ -194,6 +197,7 @@ Watch mode for auto-syncing.
 See `.mem2rc.json` for all options.
 
 Key settings:
+
 - `compile.expandImportsInAgents`: Expand @import in AGENTS.md
 - `compile.strictMode`: Fail on import errors
 - `watch.autoConvert`: Auto-convert on init
@@ -202,6 +206,7 @@ Key settings:
 ## Ignore System
 
 Priority:
+
 1. `.mem2ignore` (highest)
 2. `.gitignore` (if `excludeGitignored: true`)
 3. Config default ignore list
